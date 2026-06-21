@@ -1,0 +1,38 @@
+h1{
+    color:burlywood;
+    background-color: black;
+    text-align: center;
+    font-size: 30px;
+    line: height 5pxs ;
+    font-style: oblique;
+    margin-top: 10%;
+    margin-bottom: 30%;
+    padding-left: 20%;
+    padding-bottom: 30%;
+
+    border: 9px solid purple;
+    background-image: url(pic.jpg);
+}
+p{
+    color:yellowgreen;
+    
+}
+button{
+    color:hex(#58A4B0);
+    background-color: hex(#0C7C59);
+}
+body{
+    background-color: whitesmoke;
+}
+.hm{
+    background-color: blanchedalmond;
+
+}
+#pop{
+    font-family:'calibri';
+}
+body{
+    background-image: url(pic.jpg);
+    background-size: auto;
+
+}
